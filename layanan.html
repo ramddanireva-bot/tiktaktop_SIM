@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tik Tak Top Course - Layanan Pendaftaran</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" 
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"> 
+
+    <style>
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+        }
+        #pendaftaran {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        #layanan_info {
+            padding-bottom: 5rem;
+        }
+        /* Style tambahan untuk gambar card */
+        .card-img-top-custom {
+            height: 180px; /* Tinggi tetap untuk gambar */
+            object-fit: cover; /* Memastikan gambar menutupi area tanpa terdistorsi */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.jpg" alt="Tik Tak Top Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+                Tik Tak Top Course
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdownLayanan" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Layanan
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownLayanan">
+                            <li><a class="dropdown-item" href="#pendaftaran">Pendaftaran Anggota</a></li>
+                            <li><a class="dropdown-item" href="#layanan_info">Informasi Layanan</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="koleksi.html">Koleksi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="pendaftaran" class="p-5">
+        <div class="container">
+            <div class="row text-center mb-4">
+                <div class="col">
+                    <h2 class="text-primary">Formulir Pendaftaran Anggota</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form name="TikTakTop-Form-SIM">
+                        
+                        <div class="mb-3">
+                            <label for="namaLengkap" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="namaLengkap" name="Nama Lengkap" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="programKursus" class="form-label">Program Kursus</label>
+                            <select class="form-select" id="programKursus" name="Program Kursus" required>
+                                <option value="" selected disabled>Pilih Program Kursus...</option>
+                                <option value="Desain Grafis">Desain Grafis</option>
+                                <option value="Web Programming">Web Programming</option>
+                                <option value="Data Analysis">Data Analysis</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="nik" class="form-label">NIK atau Nomor Induk Siswa</label>
+                            <input type="text" class="form-control" id="nik" name="NIK atau Nomor Induk Siswa" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="alamat" class="form-label">Alamat</label>
+                            <textarea class="form-control" id="alamat" rows="3" name="Alamat" required></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="nomorWA" class="form-label">Nomor WhatsApp</label>
+                            <input type="tel" class="form-control" id="nomorWA" name="Nomor WhatsApp" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 mt-3">Kirim Pendaftaran</button>
+                        
+                        <div class="my-3 alert alert-success alert-dismissible fade show d-none" role="alert" id="alertSuccess">
+                            <strong>Terima kasih!</strong> Data pendaftaran Anda berhasil terkirim.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="layanan_info" class="p-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-4">
+                <div class="col">
+                    <h2 class="text-primary">Daftar Kelas Tersedia</h2>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 shadow-lg border-0">
+                        <img src="img/koleksi/1.jpg" class="card-img-top-custom" alt="Kelas Dasar Web">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-success">Kelas Dasar Web</h5>
+                            <p class="card-text">Mempelajari fundamental HTML, CSS, dan Bootstrap untuk membangun tampilan website profesional.</p>
+                            <a href="https://wa.me/6285366593538?text=Halo%2C%20saya%20tertarik%20dengan%20Kelas%20Dasar%20Web." target="_blank" class="btn btn-outline-success">chat admin</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card h-100 shadow-lg border-0">
+                        <img src="img/koleksi/python.jpg" class="card-img-top-custom" alt="Kelas Python Pemula">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-success">Kelas Python Pemula</h5>
+                            <p class="card-text">Pengenalan bahasa pemrograman Python untuk otomasi data dan dasar-dasar *scripting*.</p>
+                            <a href="https://wa.me/6285366593538?text=Halo%2C%20saya%20tertarik%20dengan%20Kelas%20Python%20Pemula." target="_blank" class="btn btn-outline-success">chat admin</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card h-100 shadow-lg border-0">
+                        <img src="img/koleksi/excel.jpg" class="card-img-top-custom" alt="Kelas Excel untuk Data">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-success">Kelas Excel untuk Data</h5>
+                            <p class="card-text">Menguasai fungsi canggih Excel (VLOOKUP, Pivot Table) untuk analisis dan pelaporan data.</p>
+                            <a href="https://wa.me/6285366593538?text=Halo%2C%20saya%20tertarik%20dengan%20Kelas%20Excel%20untuk%20Data." target="_blank" class="btn btn-outline-success">chat admin</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-primary text-white p-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 mb-3">
+                    <h5>Alamat</h5>
+                    <p>Jl. Kaliurang KM 14,5 UII<br>Yogyakarta 55555</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-envelope-fill me-2"></i>tiktaktop@course.com<br><i class="bi bi-phone-fill me-2"></i>(0274) 123-456</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Social Media</h5>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+            <hr class="my-3 border-light">
+            <p class="text-center mb-0">© 2025 Tik Tak Top Course | Dibuat untuk Evaluasi  4 SIM B.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycby10dP8vGC1xLm5hBav8GbcqywofWOpLEr0NSo6Ni8Sb_8VeiNTdIdLwDn0zlsqmdFCIg/exec'; 
+        
+        const form = document.forms['TikTakTop-Form-SIM'];
+        const alertSuccess = document.getElementById('alertSuccess');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            
+            const btnSubmit = form.querySelector('button[type="submit"]');
+            
+            btnSubmit.disabled = true;
+            btnSubmit.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Mengirim...';
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+              .then(response => {
+                  if (response.ok) {
+                      alertSuccess.classList.remove('d-none'); 
+                      form.reset(); 
+                  } else {
+                      alert('Gagal mengirim data. Pastikan URL Apps Script benar dan sudah di-deploy.');
+                  }
+                  
+                  btnSubmit.disabled = false;
+                  btnSubmit.innerHTML = 'Kirim Pendaftaran';
+              })
+              .catch(error => {
+                  console.error('Error!', error.message);
+                  alert('Terjadi kesalahan jaringan atau koneksi: ' + error.message);
+              
+                  btnSubmit.disabled = false;
+                  btnSubmit.innerHTML = 'Kirim Pendaftaran';
+              })
+        });
+    </script>
+</body>
+</html>

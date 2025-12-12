@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tik Tak Top Course - Koleksi Modul</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" 
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"> 
+
+    <style>
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+        }
+        #koleksi {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+            min-height: 80vh; 
+        }
+       
+        .card-koleksi {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .card-koleksi:hover {
+            transform: translateY(-5px); 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+        }
+        .card-img-top-koleksi {
+            height: 220px; 
+            object-fit: cover;
+            border-bottom: 3px solid #007bff; 
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.jpg" alt="Tik Tak Top Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+                Tik Tak Top Course
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLayanan" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Layanan
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownLayanan">
+                            <li><a class="dropdown-item" href="layanan.html#pendaftaran">Pendaftaran Anggota</a></li>
+                            <li><a class="dropdown-item" href="layanan.html#layanan_info">Informasi Layanan</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="koleksi.html">Koleksi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="koleksi" class="p-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="text-primary fw-bold">Modul Pembelajaran</h2>
+                </div>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4"> 
+                
+                <div class="col">
+                    <div class="card h-100 shadow-lg card-koleksi">
+                        <img src="img/koleksi/1.jpg" class="card-img-top-koleksi" alt="Modul Kelas Dasar Web">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2"><i class="bi bi-code-square me-1"></i> Web Development</span>
+                            <h5 class="card-title text-dark">Kelas Dasar Web</h5>
+                            <p class="card-text text-muted">Modul lengkap tentang fundamental HTML, CSS, dan Bootstrap. Anda akan menghasilkan proyek *landing page* profesional.</p>
+                            <a href="layanan.html#layanan_info" class="btn btn-sm btn-outline-primary mt-2">Daftar Sekarang</a>
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-lg card-koleksi">
+                        <img src="img/koleksi/python.jpg" class="card-img-top-koleksi" alt="Modul Kelas Python Pemula">
+                        <div class="card-body">
+                            <span class="badge bg-info mb-2"><i class="bi bi-robot me-1"></i> Programming</span>
+                            <h5 class="card-title text-dark">Kelas Python Pemula</h5>
+                            <p class="card-text text-muted">Modul pengenalan Python, fokus pada otomasi tugas sehari-hari dan dasar-dasar *scripting*. Proyek akhir: program sederhana.</p>
+                            <a href="layanan.html#layanan_info" class="btn btn-sm btn-outline-primary mt-2">Daftar Sekarang</a>
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-lg card-koleksi">
+                        <img src="img/koleksi/excel.jpg" class="card-img-top-koleksi" alt="Modul Kelas Excel untuk Data">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2"><i class="bi bi-bar-chart-fill me-1"></i> Data Analysis</span>
+                            <h5 class="card-title text-dark">Kelas Excel untuk Data</h5>
+                            <p class="card-text text-muted">Modul praktis untuk menguasai fungsi canggih Excel. Proyek akhir: Laporan dan Dashboard Data menggunakan Pivot Table.</p>
+                            <a href="layanan.html#layanan_info" class="btn btn-sm btn-outline-primary mt-2">Daftar Sekarang</a>
+                        </div>
+                    </div> 
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer class="bg-primary text-white p-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 mb-3">
+                    <h5>Alamat</h5>
+                    <p>Jl. Kaliurang KM 14,5 UII<br>Yogyakarta 55555</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-envelope-fill me-2"></i>tiktaktop@course.com<br><i class="bi bi-phone-fill me-2"></i>(0274) 123-456</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Social Media</h5>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+            <hr class="my-3 border-light">
+            <p class="text-center mb-0">© 2025 Tik Tak Top Course | Dibuat untuk Evaluasi  4 SIM B.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
